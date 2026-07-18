@@ -1,0 +1,226 @@
+/* ============================================================
+   App — Estilos globales de aplicación
+   ============================================================ */
+
+/* --- Pantalla de carga --- */
+.app-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-loading__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.app-loading__icon {
+  font-size: 3rem;
+  animation: float 2s ease-in-out infinite;
+}
+
+.app-loading p {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+/* --- Pantalla de configuración --- */
+.setup-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+}
+
+.setup-card {
+  max-width: 520px;
+  width: 100%;
+  background: var(--bg-card);
+  border: 1.5px solid rgba(26,107,53,0.22);
+  border-radius: var(--radius-xl);
+  padding: var(--space-10) var(--space-8);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.setup-icon {
+  font-size: 3rem;
+  text-align: center;
+}
+
+.setup-title {
+  font-size: var(--fs-2xl);
+  font-weight: 800;
+  color: var(--accent-primary);
+  text-align: center;
+}
+
+.setup-body {
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.setup-steps {
+  background: var(--bg-elevated);
+  border-radius: var(--radius-md);
+  padding: var(--space-5) var(--space-5) var(--space-5) var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.setup-steps li {
+  color: var(--text-secondary);
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+}
+
+.setup-steps a {
+  color: var(--accent-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.setup-steps a:hover { text-decoration: underline; }
+
+.setup-steps code, .setup-note code {
+  font-size: 0.85em;
+  background: rgba(26,107,53,0.08);
+  padding: 1px 6px;
+  border-radius: 4px;
+  color: #1a6b35;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.setup-note {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* --- Pantalla de opciones (offline vs Google) --- */
+.setup-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.setup-option-note {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: calc(-1 * var(--space-2));
+}
+
+.setup-divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  text-align: center;
+}
+
+.setup-google-steps {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+}
+
+.setup-steps-title {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-3);
+}
+
+.setup-env-preview {
+  font-size: 0.78em;
+  background: rgba(26,107,53,0.06);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  color: #1a6b35;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  margin-top: var(--space-1);
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* ============================================================
+   Google Step Screen — Pantalla intermedia para Admin
+   ============================================================ */
+.google-step-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+}
+
+.google-step-card {
+  width: 100%;
+  max-width: 380px;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(20px);
+  border: 1.5px solid rgba(26,107,53,0.22);
+  border-radius: var(--radius-xl);
+  padding: var(--space-10) var(--space-8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+  box-shadow: 0 20px 60px rgba(26,107,53,0.14), 0 0 0 1px rgba(247,195,25,0.12);
+}
+
+.google-step-header { text-align: center; }
+
+.google-step-icon {
+  font-size: 3.5rem;
+  display: block;
+  margin-bottom: var(--space-3);
+  filter: drop-shadow(0 0 16px rgba(26,107,53,0.40));
+}
+
+.google-step-title {
+  font-size: var(--fs-2xl);
+  font-weight: 800;
+  background: var(--grad-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: var(--space-2);
+}
+
+.google-step-sub {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.google-step-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.btn-link {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  text-decoration: underline;
+  transition: color var(--transition-fast);
+}
+.btn-link:hover { color: var(--text-primary); }
